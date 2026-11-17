@@ -31,20 +31,11 @@ choisir_adhesion:
   introduction:
     - Choisissez la période d’adhésion qui vous convient.
   periodes:
-    - libelle_onglet: Fin 2026
-      titre: Adhésion pour la fin de l’année 2026
-      description: Cette adhésion couvre la période restante de l’année 2026.
+    - libelle_onglet: "2027"
+      titre: Adhésion pour l’année 2027
+      description: Cette adhésion couvre l’année 2027.
       url_widget: >-
-        https://www.helloasso.com/associations/association-pour-la-perennite-programmee-circulaire/adhesions/adhesion-association-ppc/widget
+        https://www.helloasso.com/associations/association-pour-la-perennite-programmee-circulaire/adhesions/adhesion-association-ppc-2027/widget
       url_directe: >-
-        https://www.helloasso.com/associations/association-pour-la-perennite-programmee-circulaire/adhesions/adhesion-association-ppc
-    - libelle_onglet: Fin 2026 + 2027
-      titre: Adhésion fin 2026 et année 2027
-      description: >-
-        Cette adhésion couvre la fin de l’année 2026 ainsi que l’ensemble de
-        l’année 2027.
-      url_widget: >-
-        https://www.helloasso.com/associations/association-pour-la-perennite-programmee-circulaire/adhesions/adhesion-association-ppc-2026-2027/widget
-      url_directe: >-
-        https://www.helloasso.com/associations/association-pour-la-perennite-programmee-circulaire/adhesions/adhesion-association-ppc-2026-2027
+        https://www.helloasso.com/associations/association-pour-la-perennite-programmee-circulaire/adhesions/adhesion-association-ppc-2027
 ---
