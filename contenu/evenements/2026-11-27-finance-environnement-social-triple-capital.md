@@ -11,7 +11,7 @@ image: "../medias/images/evenements/2026-11-27-finance-environnement-social-trip
 image_alt: "Affiche de la conférence cocktail du jeudi 26 novembre à 19 h à NEOMA BS, Paris, avec des mains protégeant un globe posé sur des piles de pièces et un graphique en hausse, et les logos de NEOMA Alumni et de la Climate House."
 personnes_liees:
   - "christian-bruere"
-publie: false
+publie: true
 ---
 
 Le jeudi 26 novembre 2026, le groupe de travail « Triple Capital » de la Climate House Paris et le Club Finance NEOMA Alumni proposent une soirée consacrée au triple capital, présenté comme une boussole pour les entreprises : anticiper, diriger sans angle mort et piloter les résultats comme les risques financiers et socio-environnementaux.
