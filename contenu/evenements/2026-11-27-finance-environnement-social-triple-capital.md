@@ -20,6 +20,8 @@ Le format associe deux tables rondes, avec des retours d'expérience de dirigean
 
 La soirée se déroule au campus parisien de NEOMA Business School, avec une option de suivi en ligne. L'inscription, ouverte en ligne, était payante en présentiel (10 €).
 
+La table ronde a été filmée : [la vidéo est disponible sur YouTube](https://www.youtube.com/watch?v=fHiiW2FXr4A), sur la chaîne de NEOMA Alumni.
+
 ## Déroulé
 
 - **18 h 45** : accueil.
